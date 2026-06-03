@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Sustentável: Conservação de Água</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio entre a produção e a preservação do nosso bem mais precioso: a água.</p>
+        </div>
+    </header>
+
+    <section class="sobre">
+        <div class="container">
+            <h2>Água na Agricultura: O Desafio do Futuro</h2>
+            <p>Produzir alimentos para uma população crescente exige eficiência. A conservação da água no campo não é apenas uma escolha ecológica, é a garantia de que teremos solo fértil e produção forte amanhã.</p>
+        </div>
+    </section>
+
+    <section class="praticas">
+        <div class="container">
+            <h2>Tecnologias de Conservação</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Irrigação por Gotejamento</h3>
+                    <p>Aplica a água diretamente na raiz da planta, reduzindo a evaporação e o desperdício em até 60% em comparação com métodos tradicionais.</p>
+                </div>
+                <div class="card">
+                    <h3>Cisternas e Reuso</h3>
+                    <p>Captação da água da chuva e tratamento de efluentes para uso em atividades manejáveis, aliviando a pressão sobre os mananciais.</p>
+                </div>
+                <div class="card">
+                    <h3>Plantio Direto</h3>
+                    <p>A palhada sobre o solo mantém a umidade da terra por muito mais tempo, diminuindo a necessidade de regas frequentes e evitando a erosão.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="calculadora">
+        <div class="container">
+            <h2>Simulador de Economia de Água</h2>
+            <p>Descubra quanta água pode ser salva ao trocar a irrigação tradicional (aspersão comum) pelo gotejamento eficiente em uma pequena horta ou lavoura.</p>
+            
+            <div class="form-calculo">
+                <label for="area">Tamanho da área cultivada (em metros quadrados - m²):</label>
+                <input type="number" id="area" placeholder="Ex: 100" min="1">
+                <button onclick="calcularEconomia()">Calcular Impacto</button>
+            </div>
+
+            <div id="resultado" class="resultado hidden">
+                <h3>Resultado do seu Impacto:</h3>
+                <p id="texto-resultado"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Projeto Agrinho - Cultivando um Futuro Sustentável.</p>
+        </div>
+    </</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

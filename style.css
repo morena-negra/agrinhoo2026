@@ -1,0 +1,150 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(rgba(0, 76, 109, 0.7), rgba(46, 125, 50, 0.8)), url('https://images.unsplash.com/photo-1625246333195-78d9c38ad451?q=80&w=1200') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 0;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* Seções */
+section {
+    padding: 40px 0;
+}
+
+h2 {
+    color: #2e7d32;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.sobre p {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* Cartões de Práticas */
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    flex: 1;
+    min-width: 280px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-top: 5px solid #00a8cc;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #004c6d;
+    margin-bottom: 12px;
+}
+
+/* Calculadora Interativa */
+.calculadora {
+    background-color: #e8f5e9;
+    border-radius: 8px;
+}
+
+.calculadora p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-calculo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+input[type="number"] {
+    padding: 10px;
+    width: 200px;
+    border: 2px solid #a5d6a7;
+    border-radius: 4px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+/* Resultados */
+.resultado {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border-left: 5px solid #00a8cc;
+    border-radius: 4px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.hidden {
+    display: none;
+}
+
+/* Rodapé */
+footer {
+    background-color: #263238;
+    color: #b0bec5;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
